@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+
+  <title> 2024 野外崇拜 </title>
+
+  <script src="https://www.gstatic.com/firebasejs/4.9.1/firebase.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+  <h1 align="center"> 2024.11.03 高衛野外崇拜 </h1>
+
+  <header>
+    <button class="previous"> 前一張 </button>
+    <button class="next"> 下一張 </button>
+  </header>
+
+  <main>
+    <img class="image" id="image"></img>
+    <br>
+    <h2 id="title" align="center"></h3>
+    <h3 id="descript"></h3>
+  </main>
+
+</body>
+
+<script src="main.js"></script>
+<script src="database.js"></script>
+<script>
+  $(document).bind("contextmenu copy", function() {
+    return false;
+  });
+</script>
+
+</html>
